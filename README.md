@@ -8,6 +8,5 @@ PythonとC言語書いてます。
 
 <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kztdayo/kztdayo/output/github-snake-dark.svg"> <img alt="コントリビューショングラフ" src="https://raw.githubusercontent.com/kztdayo/kztdayo/output/github-snake.svg"> </picture>
 
-[![code](https://skillicons.dev/icons?i=java,kotlin,python,c,cpp,js,raspberrypi,github,gradle&theme=light)](https://skillicons.dev)
-
-[![use](https://skillicons.dev/icons?i=idea,pycharm,webstorm,phpstorm,rider,unity,vscode,gmail,discord&theme=light)](https://skillicons.dev)
+[![code](https://skillicons.dev/icons?i=java,kotlin,python,c,js,raspberrypi,github,gradle&theme=light)](https://skillicons.dev)
+[![use](https://skillicons.dev/icons?i=idea,pycharm,unity,vscode,gmail,discord&theme=light)](https://skillicons.dev)
