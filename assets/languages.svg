@@ -10,12 +10,13 @@
 </style>
 <rect class="bg" x="0.5" y="0.5" width="599" height="157" rx="8"/>
 <text x="20" y="30" font-size="16" font-weight="600">使用言語の割合</text>
-<text class="muted" x="20" y="48" font-size="11">3 リポジトリ (うち private 0) / フォーク除く / 更新 2026-12-07 10:44 JST</text>
+<text class="muted" x="20" y="48" font-size="11">4 リポジトリ (うち private 0) / フォーク除く / 更新 2026-12-08 03:55 JST</text>
 <clipPath id="c"><rect x="20" y="62" width="560" height="12" rx="6"/></clipPath>
 <g clip-path="url(#c)">
-<rect x="20.00" y="62" width="524.35" height="12" fill="#3572A5"/>
-<rect x="544.35" y="62" width="26.39" height="12" fill="#f34b7d"/>
-<rect x="570.75" y="62" width="9.25" height="12" fill="#C1F12E"/>
+<rect x="20.00" y="62" width="524.01" height="12" fill="#3572A5"/>
+<rect x="544.01" y="62" width="26.37" height="12" fill="#f34b7d"/>
+<rect x="570.38" y="62" width="9.25" height="12" fill="#C1F12E"/>
+<rect x="579.63" y="62" width="0.37" height="12" fill="#dea584"/>
 </g>
 <circle cx="25.0" cy="94" r="5" fill="#3572A5"/>
 <text x="36.0" y="98" font-size="12">Python</text>
@@ -26,4 +27,7 @@
 <circle cx="25.0" cy="118" r="5" fill="#C1F12E"/>
 <text x="36.0" y="122" font-size="12">Batchfile</text>
 <text class="muted" x="276.0" y="122" font-size="12" text-anchor="end">1.7%</text>
+<circle cx="305.0" cy="118" r="5" fill="#dea584"/>
+<text x="316.0" y="122" font-size="12">Rust</text>
+<text class="muted" x="556.0" y="122" font-size="12" text-anchor="end">0.1%</text>
 </svg>
