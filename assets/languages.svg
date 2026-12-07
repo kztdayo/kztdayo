@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="158" viewBox="0 0 600 158">
+<style>
+  text{font-family:-apple-system,'Segoe UI','Hiragino Sans','Noto Sans JP',sans-serif;fill:#24292f}
+  .bg{fill:#ffffff;stroke:#d0d7de}
+  .muted{fill:#57606a}
+  .grid{stroke:#d0d7de}
+  @media (prefers-color-scheme: dark){
+    text{fill:#e6edf3} .bg{fill:#0d1117;stroke:#30363d} .muted{fill:#8b949e} .grid{stroke:#30363d}
+  }
+</style>
+<rect class="bg" x="0.5" y="0.5" width="599" height="157" rx="8"/>
+<text x="20" y="30" font-size="16" font-weight="600">使用言語の割合</text>
+<text class="muted" x="20" y="48" font-size="11">3 リポジトリ (うち private 0) / フォーク除く / 更新 2026-12-07 10:44 JST</text>
+<clipPath id="c"><rect x="20" y="62" width="560" height="12" rx="6"/></clipPath>
+<g clip-path="url(#c)">
+<rect x="20.00" y="62" width="524.35" height="12" fill="#3572A5"/>
+<rect x="544.35" y="62" width="26.39" height="12" fill="#f34b7d"/>
+<rect x="570.75" y="62" width="9.25" height="12" fill="#C1F12E"/>
+</g>
+<circle cx="25.0" cy="94" r="5" fill="#3572A5"/>
+<text x="36.0" y="98" font-size="12">Python</text>
+<text class="muted" x="276.0" y="98" font-size="12" text-anchor="end">93.6%</text>
+<circle cx="305.0" cy="94" r="5" fill="#f34b7d"/>
+<text x="316.0" y="98" font-size="12">C++</text>
+<text class="muted" x="556.0" y="98" font-size="12" text-anchor="end">4.7%</text>
+<circle cx="25.0" cy="118" r="5" fill="#C1F12E"/>
+<text x="36.0" y="122" font-size="12">Batchfile</text>
+<text class="muted" x="276.0" y="122" font-size="12" text-anchor="end">1.7%</text>
+</svg>
