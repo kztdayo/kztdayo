@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-18 03:28 JST",
-  "total_commits": 16,
+  "updated": "2026-12-19 03:30 JST",
+  "total_commits": 22,
   "yearly": [
     [
       "2026",
-      16
+      22
     ]
   ],
   "monthly": [
@@ -54,13 +54,13 @@
     ],
     [
       "12月",
-      16
+      22
     ]
   ],
   "languages": {
-    "Python": 63975,
+    "Python": 269713,
+    "Batchfile": 8192,
     "C++": 3220,
-    "Batchfile": 1129,
     "Rust": 45
   }
 }
