@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 03:34 JST",
+  "updated": "2026-12-25 03:29 JST",
   "total_commits": 24,
   "yearly": [
     [
@@ -59,7 +59,10 @@
   ],
   "languages": {
     "Python": 269788,
-    "Batchfile": 8192,
+    "Go": 143569,
+    "Svelte": 55034,
+    "Batchfile": 9975,
+    "JavaScript": 4603,
     "C++": 3220,
     "Rust": 45
   }
