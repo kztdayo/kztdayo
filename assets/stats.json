@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-25 03:29 JST",
-  "total_commits": 24,
+  "updated": "2026-12-26 03:31 JST",
+  "total_commits": 50,
   "yearly": [
     [
       "2026",
-      24
+      50
     ]
   ],
   "monthly": [
@@ -54,15 +54,15 @@
     ],
     [
       "12月",
-      24
+      50
     ]
   ],
   "languages": {
+    "Go": 296763,
     "Python": 269788,
-    "Go": 143569,
-    "Svelte": 55034,
+    "Svelte": 115247,
+    "JavaScript": 11058,
     "Batchfile": 9975,
-    "JavaScript": 4603,
     "C++": 3220,
     "Rust": 45
   }
